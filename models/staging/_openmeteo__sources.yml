@@ -1,0 +1,45 @@
+version: 2
+
+sources:
+  - name: openmeteo
+    description: >
+      Open Meteo Historical Weather API (ERA5 reanalysis), pulled by extract.py
+      into data/raw/openmeteo/. Weather data by Open-Meteo.com, CC BY 4.0.
+      Values are modeled on a grid about 25 km wide, adjusted to each
+      resort's elevation. Every column arrives as text; staging casts it.
+    meta:
+      external_location: "read_csv('data/raw/openmeteo/{name}.csv', header = true, all_varchar = true)"
+    tables:
+      - name: daily_weather
+        description: One row per resort per local day.
+        columns:
+          - name: resort_name
+            description: Resort name, matching the resorts seed.
+          - name: date
+            description: Local date at the resort, YYYY-MM-DD.
+          - name: snowfall_sum
+            description: Snowfall that day, in centimeters.
+          - name: rain_sum
+            description: Rain that day, in millimeters.
+          - name: temperature_2m_max
+            description: High temperature, in degrees Celsius.
+          - name: temperature_2m_min
+            description: Low temperature, in degrees Celsius.
+          - name: wind_gusts_10m_max
+            description: Strongest wind gust, in km per hour.
+          - name: grid_elevation_m
+            description: Elevation the API used for this resort, in meters.
+          - name: extracted_at
+            description: When extract.py pulled the row, in UTC.
+
+      - name: hourly_snow_depth
+        description: One row per resort per local hour. Snow depth only comes hourly.
+        columns:
+          - name: resort_name
+            description: Resort name, matching the resorts seed.
+          - name: time
+            description: Local hour at the resort, YYYY-MM-DDTHH:MM.
+          - name: snow_depth
+            description: Snow on the ground, in meters.
+          - name: extracted_at
+            description: When extract.py pulled the row, in UTC.

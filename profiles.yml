@@ -1,0 +1,7 @@
+ski_snow_history:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ski_snow_history.duckdb
+      threads: 4

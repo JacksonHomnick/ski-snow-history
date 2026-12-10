@@ -1,0 +1,28 @@
+name: ski_snow_history
+version: "0.1.0"
+profile: ski_snow_history
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+analysis-paths: ["analyses"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  ski_snow_history:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+
+seeds:
+  ski_snow_history:
+    resorts:
+      +column_types:
+        opening_date: date
