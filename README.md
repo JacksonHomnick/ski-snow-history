@@ -2,6 +2,8 @@
 
 A dbt and DuckDB project that models 20 seasons (2006 to 07 through 2025 to 26) of daily snow and weather for 32 Ikon and Epic ski resorts. It combines three public sources: modeled weather from Open Meteo, measured snow from NOAA weather stations, and NOAA's El Nino index. A Streamlit dashboard reads the results.
 
+**Live dashboard:** [ski-snow-history.streamlit.app](https://ski-snow-history.streamlit.app) · **dbt docs and lineage:** [jacksonhomnick.github.io/ski-snow-history](https://jacksonhomnick.github.io/ski-snow-history/)
+
 ## What it found
 
 **1. Which weeks are best at each resort?** (`mart_best_weeks`)
