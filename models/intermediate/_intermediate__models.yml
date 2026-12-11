@@ -1,0 +1,53 @@
+version: 2
+
+models:
+  - name: int_openmeteo__daily_snow_depth
+    description: One row per resort per local day; the deepest modeled snow depth of the day.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [resort_name, weather_date]
+    columns:
+      - name: snow_depth_in
+        description: Deepest modeled snow on the ground that day, in inches.
+
+  - name: int_resort_daily_modeled
+    description: One row per resort per season day (Nov to Apr) of modeled weather and snow depth.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [resort_name, weather_date]
+    columns:
+      - name: season_start_year
+        description: Year the season started; 2025 is the 2025 to 26 season.
+        data_tests:
+          - not_null
+
+  - name: int_resort_daily_observed
+    description: One row per resort per season day measured at the resort's matched station.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [resort_name, observation_date]
+    columns:
+      - name: season_start_year
+        description: Year the season started.
+        data_tests:
+          - not_null
+
+  - name: int_enso_by_season
+    description: One row per season with its El Nino or La Nina phase, from the Dec, Jan, Feb index.
+    columns:
+      - name: season_start_year
+        description: Year the season started.
+        data_tests:
+          - unique
+          - not_null
+      - name: enso_phase
+        description: El Nino, La Nina, or Neutral.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['El Nino', 'La Nina', 'Neutral']
+      - name: enso_strength
+        description: Very strong, Strong, Moderate, Weak, or None, by NOAA's thresholds.

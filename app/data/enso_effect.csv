@@ -1,0 +1,97 @@
+resort_name,region,state,enso_phase,seasons,avg_modeled_snowfall_in,snowfall_vs_average_pct,avg_observed_peak_depth_in,peak_depth_vs_average_pct
+Whitetail,East,PA,La Nina,8,15.1,-25.0,5.1,-33.0
+Snowshoe,East,WV,La Nina,8,45.9,-8.0,18.6,-12.0
+Sugarbush,East,VT,Neutral,5,71.5,-5.0,21.0,2.0
+Mammoth,West,CA,El Nino,7,147.1,-17.0,17.3,-23.0
+Mount Snow,East,VT,El Nino,7,78.2,-1.0,24.7,-19.0
+Palisades Tahoe,West,CA,El Nino,7,193.3,-4.0,97.4,-5.0
+Tremblant,East,QC,El Nino,7,73.4,-6.0,,
+Stratton,East,VT,La Nina,8,76.4,2.0,33.0,8.0
+Copper Mountain,West,CO,Neutral,5,97.6,-1.0,55.8,-2.0
+Big Sky,West,MT,La Nina,8,107.0,7.0,74.3,11.0
+Killington,East,VT,El Nino,7,78.5,3.0,15.3,-0.0
+Keystone,West,CO,El Nino,7,82.0,-0.0,16.9,5.0
+Snowbird,West,UT,El Nino,7,109.2,-9.0,106.3,-6.0
+Liberty,East,PA,El Nino,7,25.4,13.0,8.6,55.0
+Camelback,East,PA,La Nina,8,34.5,-1.0,9.4,-13.0
+Okemo,East,VT,Neutral,5,69.1,-7.0,33.0,8.0
+Steamboat,West,CO,La Nina,8,120.0,4.0,73.5,4.0
+Seven Springs,East,PA,Neutral,5,53.8,11.0,13.0,4.0
+Heavenly,West,CA,La Nina,8,197.7,5.0,91.5,13.0
+Blue Mountain,East,PA,Neutral,5,33.4,14.0,,
+Sunday River,East,ME,El Nino,7,92.8,7.0,21.9,-8.0
+Brighton,West,UT,Neutral,5,140.2,5.0,75.2,-5.0
+Sugarbush,East,VT,La Nina,8,77.3,3.0,21.4,4.0
+Copper Mountain,West,CO,La Nina,8,98.2,-1.0,55.4,-2.0
+Whitetail,East,PA,Neutral,5,22.0,9.0,6.2,-19.0
+Vail,West,CO,El Nino,7,110.1,-0.0,62.6,2.0
+Snowshoe,East,WV,Neutral,5,54.2,8.0,19.4,-8.0
+Stratton,East,VT,Neutral,5,72.8,-3.0,33.0,8.0
+Taos,West,NM,Neutral,5,56.2,-7.0,23.0,-26.0
+Stowe,East,VT,La Nina,8,86.7,-0.0,86.6,-4.0
+Breckenridge,West,CO,La Nina,8,85.2,-3.0,39.3,-13.0
+Mount Snow,East,VT,Neutral,5,77.8,-2.0,33.0,8.0
+Mammoth,West,CA,Neutral,5,192.8,9.0,20.8,-7.0
+Vail,West,CO,La Nina,8,112.0,1.0,64.4,5.0
+Tremblant,East,QC,Neutral,5,77.8,-0.0,,
+Sugarbush,East,VT,El Nino,7,76.0,1.0,19.5,-6.0
+Copper Mountain,West,CO,El Nino,7,100.6,2.0,58.7,4.0
+Palisades Tahoe,West,CA,Neutral,5,191.6,-5.0,99.4,-4.0
+Okemo,East,VT,La Nina,8,74.7,1.0,33.0,8.0
+Winter Park,West,CO,El Nino,7,79.0,1.0,45.7,-1.0
+Heavenly,West,CA,Neutral,5,191.0,2.0,76.4,-5.0
+Arapahoe Basin,West,CO,El Nino,7,90.7,4.0,65.0,-2.0
+Camelback,East,PA,Neutral,5,39.4,13.0,13.3,23.0
+Jackson Hole,West,WY,El Nino,7,124.2,-15.0,81.1,-8.0
+Park City,West,UT,El Nino,7,109.1,-7.0,76.3,-0.0
+Blue Mountain,East,PA,La Nina,8,27.9,-5.0,5.0,-39.0
+Brighton,West,UT,La Nina,8,141.0,5.0,85.1,8.0
+Seven Springs,East,PA,La Nina,8,47.0,-3.0,10.6,-15.0
+Steamboat,West,CO,Neutral,5,113.8,-2.0,65.4,-8.0
+Big Sky,West,MT,Neutral,5,106.1,6.0,63.8,-4.0
+Keystone,West,CO,Neutral,5,85.1,3.0,17.4,8.0
+Killington,East,VT,Neutral,5,71.8,-6.0,16.0,5.0
+Mount Snow,East,VT,La Nina,8,81.0,2.0,33.0,8.0
+Stratton,East,VT,El Nino,7,74.8,-0.0,24.7,-19.0
+Snowshoe,East,WV,El Nino,7,52.0,4.0,25.1,19.0
+Tremblant,East,QC,La Nina,8,82.4,5.0,,
+Palisades Tahoe,West,CA,La Nina,8,213.7,6.0,110.3,7.0
+Mammoth,West,CA,La Nina,8,192.4,9.0,27.8,24.0
+Whitetail,East,PA,El Nino,7,24.8,23.0,11.6,51.0
+Vail,West,CO,Neutral,5,109.1,-1.0,55.8,-9.0
+Alta,West,UT,La Nina,8,126.3,5.0,131.4,10.0
+Taos,West,NM,El Nino,7,66.1,9.0,37.1,20.0
+Roundtop,East,PA,La Nina,8,14.1,-26.0,5.6,-33.0
+Keystone,West,CO,La Nina,8,81.0,-2.0,14.6,-9.0
+Killington,East,VT,La Nina,8,77.7,2.0,14.9,-3.0
+Big Sky,West,MT,El Nino,7,88.4,-12.0,60.1,-10.0
+Arapahoe Basin,West,CO,Neutral,5,86.8,-1.0,68.2,3.0
+Steamboat,West,CO,El Nino,7,111.8,-3.0,72.1,2.0
+Liberty,East,PA,La Nina,8,17.9,-20.0,3.3,-41.0
+Heavenly,West,CA,El Nino,7,175.1,-7.0,71.6,-11.0
+Winter Park,West,CO,Neutral,5,78.8,1.0,46.0,-0.0
+Snowbird,West,UT,La Nina,8,126.3,5.0,122.8,8.0
+Camelback,East,PA,El Nino,7,31.9,-8.0,11.1,3.0
+Sunday River,East,ME,La Nina,8,84.9,-2.0,24.8,4.0
+Park City,West,UT,Neutral,5,117.6,-0.0,70.8,-7.0
+Jackson Hole,West,WY,Neutral,5,162.1,11.0,91.4,4.0
+Okemo,East,VT,El Nino,7,76.5,3.0,24.7,-19.0
+Arapahoe Basin,West,CO,La Nina,8,84.6,-3.0,66.3,-0.0
+Snowbird,West,UT,Neutral,5,125.4,4.0,108.6,-4.0
+Liberty,East,PA,Neutral,5,26.0,15.0,5.8,3.0
+Seven Springs,East,PA,El Nino,7,46.9,-4.0,14.1,13.0
+Park City,West,UT,La Nina,8,125.3,6.0,80.3,5.0
+Blue Mountain,East,PA,El Nino,7,28.3,-4.0,11.5,39.0
+Sunday River,East,ME,Neutral,5,81.5,-6.0,25.2,6.0
+Brighton,West,UT,El Nino,7,121.0,-10.0,75.9,-4.0
+Winter Park,West,CO,La Nina,8,76.7,-2.0,46.4,1.0
+Jackson Hole,West,WY,La Nina,8,153.7,6.0,92.1,5.0
+Roundtop,East,PA,Neutral,5,23.0,21.0,8.4,1.0
+Stowe,East,VT,El Nino,7,87.7,1.0,90.8,1.0
+Alta,West,UT,Neutral,5,125.4,4.0,110.2,-8.0
+Breckenridge,West,CO,El Nino,7,89.7,2.0,54.4,21.0
+Taos,West,NM,La Nina,8,58.9,-3.0,30.6,-1.0
+Roundtop,East,PA,El Nino,7,22.0,15.0,11.4,37.0
+Breckenridge,West,CO,Neutral,5,88.9,1.0,41.4,-8.0
+Alta,West,UT,El Nino,7,109.2,-9.0,112.2,-6.0
+Stowe,East,VT,Neutral,5,85.5,-1.0,94.4,5.0

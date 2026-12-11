@@ -26,3 +26,15 @@ seeds:
     resorts:
       +column_types:
         opening_date: date
+    resort_stations:
+      +column_types:
+        distance_km: double
+        elevation_gap_m: integer
+        snow_depth_coverage_pct: integer
+
+vars:
+  # Seasons are named by the year they start: 2025 is the 2025 to 26 season.
+  first_season: 2006
+  last_season: 2025
+  # Fewest seasons each resort needs; CI lowers it to run on a small sample.
+  min_seasons: 15

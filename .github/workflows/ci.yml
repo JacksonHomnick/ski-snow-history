@@ -1,0 +1,63 @@
+name: CI
+
+# Builds and tests the whole project on a small sample on every push and pull request:
+# 2 resorts and 1 season of modeled weather, every matched station for that season,
+# and the full El Nino index. On main, it also publishes the dbt docs site.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Extract a sample
+        run: |
+          python -m extract.openmeteo --resorts Snowshoe Alta --seasons 2025
+          python -m extract.ghcn --from-seed --seasons 2025
+          python -m extract.oni
+
+      - name: Build and test
+        run: |
+          dbt deps
+          dbt build --vars '{min_seasons: 0}'
+
+      - name: Generate docs
+        run: |
+          dbt docs generate
+          mkdir site
+          cp target/index.html target/manifest.json target/catalog.json site/
+
+      - name: Upload docs
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  docs:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

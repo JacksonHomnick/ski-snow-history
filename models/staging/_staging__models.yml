@@ -1,0 +1,106 @@
+version: 2
+
+models:
+  - name: stg_openmeteo__daily_weather
+    description: One row per resort per day of modeled weather, in US units.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [resort_name, weather_date]
+    columns:
+      - name: resort_name
+        description: Resort name, matching the resorts seed.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('resorts')
+                field: name
+      - name: weather_date
+        description: Local date at the resort.
+        data_tests:
+          - not_null
+      - name: snowfall_in
+        description: Modeled snowfall that day, in inches.
+      - name: rain_in
+        description: Modeled rain that day, in inches.
+      - name: high_f
+        description: High temperature, in degrees Fahrenheit.
+      - name: low_f
+        description: Low temperature, in degrees Fahrenheit.
+      - name: wind_gust_mph
+        description: Strongest wind gust, in miles per hour.
+      - name: grid_elevation_m
+        description: Elevation the model used for the resort, in meters.
+      - name: extracted_at
+        description: When the extract pulled the row, in UTC.
+
+  - name: stg_openmeteo__hourly_snow_depth
+    description: One row per resort per local hour of modeled snow on the ground, in inches.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [resort_name, observed_at]
+    columns:
+      - name: resort_name
+        description: Resort name, matching the resorts seed.
+        data_tests:
+          - not_null
+      - name: observed_at
+        description: Local hour at the resort.
+        data_tests:
+          - not_null
+      - name: snow_depth_in
+        description: Modeled snow on the ground, in inches.
+      - name: extracted_at
+        description: When the extract pulled the row, in UTC.
+
+  - name: stg_ghcn__daily_snow
+    description: One row per station per day of measured snow, in inches.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [station_id, observation_date]
+    columns:
+      - name: station_id
+        description: GHCN station ID.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('resort_stations')
+                field: station_id
+      - name: observation_date
+        description: Date of the observation.
+        data_tests:
+          - not_null
+      - name: snowfall_in
+        description: Measured new snow, in inches. Blank at most SNOTEL stations.
+      - name: snow_depth_in
+        description: Measured snow on the ground, in inches.
+
+  - name: stg_noaa__oni
+    description: One row per 3 month window of the Oceanic Nino Index.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [center_year, center_month]
+    columns:
+      - name: season_code
+        description: The window's month initials, such as DJF.
+        data_tests:
+          - not_null
+      - name: center_year
+        description: Year of the window's middle month.
+      - name: center_month
+        description: Middle month of the window, 1 to 12.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+                quote: false
+      - name: nino34_temp_c
+        description: Average Nino 3.4 sea surface temperature, in degrees Celsius.
+      - name: oni_anomaly_c
+        description: Departure from normal, in degrees Celsius.

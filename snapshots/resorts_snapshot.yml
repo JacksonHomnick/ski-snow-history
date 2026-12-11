@@ -1,0 +1,11 @@
+snapshots:
+  - name: resorts_snapshot
+    description: >
+      History of the resorts seed. When a resort's pass, opening date, or travel
+      numbers change, the old row is closed (dbt_valid_to) and a new one opens:
+      a Type 2 slowly changing dimension.
+    relation: ref('resorts')
+    config:
+      unique_key: name
+      strategy: check
+      check_cols: all

@@ -1,0 +1,187 @@
+resort_name,month_number,month_name,paired_days,avg_modeled_depth_in,avg_observed_depth_in,avg_gap_in,modeled_to_observed_ratio,region,station_name,station_network,station_distance_km,station_elevation_gap_m,has_large_elevation_gap
+Sugarbush,2,Feb,510,17.4,10.1,7.3,1.72,East,S Lincoln,Cooperative or other,9.1,-491,False
+Okemo,1,Jan,492,9.6,11.3,-1.7,0.85,East,Peru,Cooperative or other,21.7,-282,False
+Keystone,11,Nov,600,6.1,1.4,4.7,4.36,West,Dillon 1 E,Cooperative or other,8.0,-232,False
+Jackson Hole,2,Feb,565,46.8,66.0,-19.2,0.71,West,Phillips Bench,SNOTEL,10.0,-101,False
+Palisades Tahoe,3,Mar,620,53.4,80.0,-26.6,0.67,West,Squaw Valley G.C.,SNOTEL,2.2,147,False
+Whitetail,1,Jan,620,1.5,0.9,0.6,1.67,East,Hagerstown 1E,Cooperative or other,23.0,-238,False
+Sunday River,3,Mar,619,24.8,9.1,15.8,2.73,East,Berlin,Cooperative or other,26.2,-320,False
+Okemo,4,Apr,466,4.4,4.7,-0.3,0.94,East,Peru,Cooperative or other,21.7,-282,False
+Okemo,2,Feb,469,16.1,19.1,-2.9,0.84,East,Peru,Cooperative or other,21.7,-282,False
+Stowe,1,Jan,575,14.0,40.9,-26.9,0.34,East,Mt Mansfield,Cooperative or other,2.8,304,False
+Blue Mountain,4,Apr,440,0.0,0.0,0.0,,East,Beltzville Dam,Cooperative or other,12.3,-75,False
+Whitetail,12,Dec,620,0.7,0.3,0.4,2.33,East,Hagerstown 1E,Cooperative or other,23.0,-238,False
+Whitetail,4,Apr,600,0.0,0.0,0.0,,East,Hagerstown 1E,Cooperative or other,23.0,-238,False
+Killington,12,Dec,601,6.6,2.2,4.3,3.0,East,Rutland,Cooperative or other,12.9,-811,True
+Liberty,2,Feb,430,2.2,0.7,1.6,3.14,East,Emmitsburg 2 Se,Cooperative or other,12.4,-177,False
+Liberty,4,Apr,539,0.0,0.0,0.0,,East,Emmitsburg 2 Se,Cooperative or other,12.4,-177,False
+Heavenly,12,Dec,620,13.7,20.3,-6.6,0.67,West,Heavenly Valley,SNOTEL,2.4,16,False
+Heavenly,1,Jan,620,27.1,38.5,-11.4,0.7,West,Heavenly Valley,SNOTEL,2.4,16,False
+Jackson Hole,11,Nov,600,9.4,13.2,-3.8,0.71,West,Phillips Bench,SNOTEL,10.0,-101,False
+Snowshoe,11,Nov,591,0.9,1.0,-0.1,0.9,East,Snowshoe,Cooperative or other,0.9,64,False
+Palisades Tahoe,12,Dec,620,17.0,31.2,-14.2,0.54,West,Squaw Valley G.C.,SNOTEL,2.2,147,False
+Mammoth,4,Apr,596,42.6,1.3,41.3,32.77,West,Lee Vining,Cooperative or other,37.0,-828,True
+Brighton,2,Feb,527,39.2,58.0,-18.8,0.68,West,Silver Lake Brighton,Cooperative or other,0.3,-136,False
+Arapahoe Basin,4,Apr,565,32.3,51.9,-19.6,0.62,West,Grizzly Peak,SNOTEL,0.8,-117,False
+Breckenridge,4,Apr,600,33.9,15.5,18.4,2.19,West,Breckenridge,Cooperative or other,0.7,-274,False
+Copper Mountain,11,Nov,592,7.4,9.4,-1.9,0.79,West,Copper Mountain,SNOTEL,2.2,16,False
+Mount Snow,4,Apr,466,3.8,4.7,-0.9,0.81,East,Peru,Cooperative or other,33.7,-282,False
+Okemo,3,Mar,514,13.9,17.0,-3.1,0.82,East,Peru,Cooperative or other,21.7,-282,False
+Keystone,1,Jan,620,21.9,8.2,13.7,2.67,West,Dillon 1 E,Cooperative or other,8.0,-232,False
+Big Sky,11,Nov,600,9.1,12.5,-3.5,0.73,West,Lone Mountain,SNOTEL,2.9,107,False
+Roundtop,3,Mar,620,1.1,0.3,0.8,3.67,East,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,False
+Seven Springs,12,Dec,553,1.9,0.9,0.9,2.11,East,Donegal 2 Nw,Cooperative or other,14.9,-301,False
+Killington,2,Feb,565,16.9,6.8,10.1,2.49,East,Rutland,Cooperative or other,12.9,-811,True
+Liberty,11,Nov,570,0.2,0.0,0.2,,East,Emmitsburg 2 Se,Cooperative or other,12.4,-177,False
+Arapahoe Basin,3,Mar,589,30.4,54.8,-24.3,0.55,West,Grizzly Peak,SNOTEL,0.8,-117,False
+Vail,2,Feb,565,34.1,45.9,-11.8,0.74,West,Vail Mountain,SNOTEL,2.6,39,False
+Vail,4,Apr,600,37.5,42.6,-5.1,0.88,West,Vail Mountain,SNOTEL,2.6,39,False
+Copper Mountain,2,Feb,561,32.6,42.6,-10.0,0.77,West,Copper Mountain,SNOTEL,2.2,16,False
+Steamboat,1,Jan,618,31.3,45.0,-13.8,0.7,West,Dry Lake,SNOTEL,8.4,-240,False
+Mount Snow,11,Nov,380,1.5,1.2,0.3,1.25,East,Peru,Cooperative or other,33.7,-282,False
+Sugarbush,12,Dec,593,6.4,3.7,2.7,1.73,East,S Lincoln,Cooperative or other,9.1,-491,False
+Sunday River,11,Nov,594,1.7,0.6,1.2,2.83,East,Berlin,Cooperative or other,26.2,-320,False
+Brighton,12,Dec,587,17.7,25.6,-7.9,0.69,West,Silver Lake Brighton,Cooperative or other,0.3,-136,False
+Roundtop,2,Feb,565,2.9,1.3,1.6,2.23,East,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,False
+Stratton,2,Feb,469,15.2,19.1,-3.9,0.8,East,Peru,Cooperative or other,16.6,-382,False
+Breckenridge,2,Feb,565,28.2,30.1,-2.0,0.94,West,Breckenridge,Cooperative or other,0.7,-274,False
+Vail,11,Nov,599,6.7,9.8,-3.1,0.68,West,Vail Mountain,SNOTEL,2.6,39,False
+Camelback,11,Nov,535,0.4,0.1,0.4,4.0,East,E Stroudsburg,Cooperative or other,13.1,-456,False
+Alta,11,Nov,551,5.4,11.8,-6.4,0.46,West,Alta,Cooperative or other,0.3,-245,False
+Big Sky,2,Feb,565,33.1,47.6,-14.5,0.7,West,Lone Mountain,SNOTEL,2.9,107,False
+Snowbird,2,Feb,565,35.5,78.2,-42.7,0.45,West,Snowbird,SNOTEL,2.7,38,False
+Roundtop,1,Jan,620,1.4,0.8,0.6,1.75,East,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,False
+Stratton,4,Apr,466,3.4,4.7,-1.3,0.72,East,Peru,Cooperative or other,16.6,-382,False
+Stratton,1,Jan,492,8.8,11.3,-2.5,0.78,East,Peru,Cooperative or other,16.6,-382,False
+Arapahoe Basin,11,Nov,581,6.0,13.4,-7.4,0.45,West,Grizzly Peak,SNOTEL,0.8,-117,False
+Taos,11,Nov,558,1.7,2.6,-0.9,0.65,West,Red River Pass #2,SNOTEL,15.4,-198,False
+Heavenly,2,Feb,565,35.0,51.0,-16.0,0.69,West,Heavenly Valley,SNOTEL,2.4,16,False
+Winter Park,1,Jan,620,19.5,27.2,-7.6,0.72,West,Winter Park,Cooperative or other,0.1,-219,False
+Sugarbush,3,Mar,545,16.0,7.7,8.4,2.08,East,S Lincoln,Cooperative or other,9.1,-491,False
+Keystone,12,Dec,620,13.9,4.8,9.1,2.9,West,Dillon 1 E,Cooperative or other,8.0,-232,False
+Big Sky,1,Jan,620,26.5,37.0,-10.5,0.72,West,Lone Mountain,SNOTEL,2.9,107,False
+Snowshoe,3,Mar,604,3.0,2.5,0.4,1.2,East,Snowshoe,Cooperative or other,0.9,64,False
+Snowbird,12,Dec,620,15.4,34.5,-19.1,0.45,West,Snowbird,SNOTEL,2.7,38,False
+Brighton,1,Jan,601,32.7,45.5,-12.9,0.72,West,Silver Lake Brighton,Cooperative or other,0.3,-136,False
+Brighton,4,Apr,524,41.4,48.4,-7.0,0.86,West,Silver Lake Brighton,Cooperative or other,0.3,-136,False
+Park City,3,Mar,620,39.4,63.1,-23.7,0.62,West,Thaynes Canyon,SNOTEL,4.0,313,False
+Copper Mountain,12,Dec,618,16.3,21.2,-4.8,0.77,West,Copper Mountain,SNOTEL,2.2,16,False
+Copper Mountain,4,Apr,598,38.7,42.7,-4.0,0.91,West,Copper Mountain,SNOTEL,2.2,16,False
+Winter Park,11,Nov,600,5.7,5.9,-0.2,0.97,West,Winter Park,Cooperative or other,0.1,-219,False
+Mount Snow,12,Dec,511,6.2,6.6,-0.4,0.94,East,Peru,Cooperative or other,33.7,-282,False
+Stowe,2,Feb,536,21.1,61.9,-40.8,0.34,East,Mt Mansfield,Cooperative or other,2.8,304,False
+Snowshoe,1,Jan,600,4.9,6.1,-1.2,0.8,East,Snowshoe,Cooperative or other,0.9,64,False
+Palisades Tahoe,1,Jan,620,32.2,50.8,-18.6,0.63,West,Squaw Valley G.C.,SNOTEL,2.2,147,False
+Mammoth,1,Jan,611,31.7,7.1,24.6,4.46,West,Lee Vining,Cooperative or other,37.0,-828,True
+Whitetail,2,Feb,564,2.7,1.4,1.3,1.93,East,Hagerstown 1E,Cooperative or other,23.0,-238,False
+Snowbird,3,Mar,620,38.8,91.8,-53.0,0.42,West,Snowbird,SNOTEL,2.7,38,False
+Snowbird,1,Jan,620,29.5,58.5,-29.0,0.5,West,Snowbird,SNOTEL,2.7,38,False
+Seven Springs,3,Mar,563,2.5,0.6,1.9,4.17,East,Donegal 2 Nw,Cooperative or other,14.9,-301,False
+Seven Springs,4,Apr,552,0.3,0.1,0.2,3.0,East,Donegal 2 Nw,Cooperative or other,14.9,-301,False
+Liberty,12,Dec,544,0.6,0.1,0.5,6.0,East,Emmitsburg 2 Se,Cooperative or other,12.4,-177,False
+Camelback,12,Dec,577,2.2,0.7,1.4,3.14,East,E Stroudsburg,Cooperative or other,13.1,-456,False
+Taos,1,Jan,618,9.7,16.9,-7.2,0.57,West,Red River Pass #2,SNOTEL,15.4,-198,False
+Winter Park,4,Apr,600,29.7,19.1,10.6,1.55,West,Winter Park,Cooperative or other,0.1,-219,False
+Stowe,12,Dec,600,8.2,24.1,-15.8,0.34,East,Mt Mansfield,Cooperative or other,2.8,304,False
+Big Sky,4,Apr,600,38.1,56.7,-18.6,0.67,West,Lone Mountain,SNOTEL,2.9,107,False
+Snowshoe,12,Dec,595,2.3,2.9,-0.6,0.79,East,Snowshoe,Cooperative or other,0.9,64,False
+Roundtop,4,Apr,600,0.0,0.0,0.0,,East,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,False
+Killington,11,Nov,574,1.5,0.2,1.3,7.5,East,Rutland,Cooperative or other,12.9,-811,True
+Arapahoe Basin,2,Feb,528,26.5,48.9,-22.4,0.54,West,Grizzly Peak,SNOTEL,0.8,-117,False
+Park City,11,Nov,600,4.4,11.0,-6.6,0.4,West,Thaynes Canyon,SNOTEL,4.0,313,False
+Alta,1,Jan,594,32.6,62.9,-30.3,0.52,West,Alta,Cooperative or other,0.3,-245,False
+Alta,3,Mar,575,45.0,90.0,-44.9,0.5,West,Alta,Cooperative or other,0.3,-245,False
+Heavenly,3,Mar,620,40.6,60.4,-19.7,0.67,West,Heavenly Valley,SNOTEL,2.4,16,False
+Okemo,12,Dec,511,6.4,6.6,-0.2,0.97,East,Peru,Cooperative or other,21.7,-282,False
+Keystone,2,Feb,565,28.2,9.5,18.7,2.97,West,Dillon 1 E,Cooperative or other,8.0,-232,False
+Big Sky,12,Dec,620,18.8,25.0,-6.2,0.75,West,Lone Mountain,SNOTEL,2.9,107,False
+Whitetail,11,Nov,600,0.2,0.0,0.1,,East,Hagerstown 1E,Cooperative or other,23.0,-238,False
+Brighton,3,Mar,587,44.3,63.0,-18.8,0.7,West,Silver Lake Brighton,Cooperative or other,0.3,-136,False
+Killington,3,Mar,620,15.2,3.7,11.4,4.11,East,Rutland,Cooperative or other,12.9,-811,True
+Killington,4,Apr,577,5.0,0.1,4.8,50.0,East,Rutland,Cooperative or other,12.9,-811,True
+Arapahoe Basin,12,Dec,582,12.7,26.4,-13.7,0.48,West,Grizzly Peak,SNOTEL,0.8,-117,False
+Breckenridge,3,Mar,620,31.8,30.6,1.2,1.04,West,Breckenridge,Cooperative or other,0.7,-274,False
+Vail,12,Dec,620,16.7,22.9,-6.3,0.73,West,Vail Mountain,SNOTEL,2.6,39,False
+Vail,1,Jan,620,26.9,35.6,-8.8,0.76,West,Vail Mountain,SNOTEL,2.6,39,False
+Camelback,3,Mar,614,3.3,1.6,1.7,2.06,East,E Stroudsburg,Cooperative or other,13.1,-456,False
+Camelback,4,Apr,570,0.2,0.0,0.2,,East,E Stroudsburg,Cooperative or other,13.1,-456,False
+Taos,3,Mar,620,9.9,19.2,-9.2,0.52,West,Red River Pass #2,SNOTEL,15.4,-198,False
+Heavenly,11,Nov,600,2.9,4.9,-2.0,0.59,West,Heavenly Valley,SNOTEL,2.4,16,False
+Mount Snow,1,Jan,492,9.3,11.3,-2.0,0.82,East,Peru,Cooperative or other,33.7,-282,False
+Mount Snow,2,Feb,469,15.7,19.1,-3.3,0.82,East,Peru,Cooperative or other,33.7,-282,False
+Sugarbush,1,Jan,560,10.3,5.7,4.6,1.81,East,S Lincoln,Cooperative or other,9.1,-491,False
+Okemo,11,Nov,380,1.8,1.2,0.6,1.5,East,Peru,Cooperative or other,21.7,-282,False
+Keystone,3,Mar,620,31.7,5.4,26.4,5.87,West,Dillon 1 E,Cooperative or other,8.0,-232,False
+Jackson Hole,12,Dec,620,25.3,32.7,-7.5,0.77,West,Phillips Bench,SNOTEL,10.0,-101,False
+Jackson Hole,4,Apr,600,47.6,69.2,-21.6,0.69,West,Phillips Bench,SNOTEL,10.0,-101,False
+Palisades Tahoe,4,Apr,600,44.7,69.2,-24.4,0.65,West,Squaw Valley G.C.,SNOTEL,2.2,147,False
+Whitetail,3,Mar,620,0.8,0.2,0.6,4.0,East,Hagerstown 1E,Cooperative or other,23.0,-238,False
+Snowbird,4,Apr,600,33.3,90.7,-57.4,0.37,West,Snowbird,SNOTEL,2.7,38,False
+Roundtop,11,Nov,600,0.2,0.0,0.1,,East,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,False
+Seven Springs,11,Nov,516,0.7,0.2,0.5,3.5,East,Donegal 2 Nw,Cooperative or other,14.9,-301,False
+Seven Springs,1,Jan,558,4.1,2.8,1.3,1.46,East,Donegal 2 Nw,Cooperative or other,14.9,-301,False
+Stratton,3,Mar,514,12.7,17.0,-4.3,0.75,East,Peru,Cooperative or other,16.6,-382,False
+Liberty,3,Mar,529,1.0,0.2,0.8,5.0,East,Emmitsburg 2 Se,Cooperative or other,12.4,-177,False
+Park City,1,Jan,620,30.2,42.5,-12.3,0.71,West,Thaynes Canyon,SNOTEL,4.0,313,False
+Camelback,1,Jan,576,2.7,1.6,1.1,1.69,East,E Stroudsburg,Cooperative or other,13.1,-456,False
+Sunday River,12,Dec,618,8.9,4.5,4.3,1.98,East,Berlin,Cooperative or other,26.2,-320,False
+Sunday River,1,Jan,619,17.5,9.4,8.0,1.86,East,Berlin,Cooperative or other,26.2,-320,False
+Stowe,3,Mar,587,18.6,73.5,-54.9,0.25,East,Mt Mansfield,Cooperative or other,2.8,304,False
+Jackson Hole,1,Jan,620,38.9,51.1,-12.2,0.76,West,Phillips Bench,SNOTEL,10.0,-101,False
+Big Sky,3,Mar,620,35.6,54.2,-18.6,0.66,West,Lone Mountain,SNOTEL,2.9,107,False
+Mammoth,12,Dec,594,16.5,2.8,13.7,5.89,West,Lee Vining,Cooperative or other,37.0,-828,True
+Stratton,11,Nov,380,1.6,1.2,0.3,1.33,East,Peru,Cooperative or other,16.6,-382,False
+Park City,2,Feb,565,36.8,55.4,-18.6,0.66,West,Thaynes Canyon,SNOTEL,4.0,313,False
+Park City,4,Apr,600,30.5,57.6,-27.2,0.53,West,Thaynes Canyon,SNOTEL,4.0,313,False
+Steamboat,3,Mar,614,39.8,56.0,-16.2,0.71,West,Dry Lake,SNOTEL,8.4,-240,False
+Alta,4,Apr,541,43.0,80.4,-37.4,0.53,West,Alta,Cooperative or other,0.3,-245,False
+Winter Park,2,Feb,565,25.4,34.4,-9.0,0.74,West,Winter Park,Cooperative or other,0.1,-219,False
+Stowe,4,Apr,566,6.9,66.2,-59.3,0.1,East,Mt Mansfield,Cooperative or other,2.8,304,False
+Palisades Tahoe,2,Feb,565,43.0,66.0,-23.0,0.65,West,Squaw Valley G.C.,SNOTEL,2.2,147,False
+Mammoth,2,Feb,563,43.1,8.2,34.8,5.26,West,Lee Vining,Cooperative or other,37.0,-828,True
+Brighton,11,Nov,531,5.5,9.0,-3.5,0.61,West,Silver Lake Brighton,Cooperative or other,0.3,-136,False
+Roundtop,12,Dec,620,0.7,0.2,0.5,3.5,East,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,False
+Liberty,1,Jan,525,1.3,0.5,0.8,2.6,East,Emmitsburg 2 Se,Cooperative or other,12.4,-177,False
+Park City,12,Dec,620,16.1,26.3,-10.2,0.61,West,Thaynes Canyon,SNOTEL,4.0,313,False
+Copper Mountain,3,Mar,618,36.4,46.7,-10.3,0.78,West,Copper Mountain,SNOTEL,2.2,16,False
+Alta,12,Dec,608,17.8,35.4,-17.6,0.5,West,Alta,Cooperative or other,0.3,-245,False
+Sunday River,4,Apr,595,13.7,1.0,12.7,13.7,East,Berlin,Cooperative or other,26.2,-320,False
+Stowe,11,Nov,556,2.3,7.1,-4.8,0.32,East,Mt Mansfield,Cooperative or other,2.8,304,False
+Blue Mountain,2,Feb,393,3.9,2.9,1.0,1.34,East,Beltzville Dam,Cooperative or other,12.3,-75,False
+Vail,3,Mar,620,37.2,48.9,-11.7,0.76,West,Vail Mountain,SNOTEL,2.6,39,False
+Camelback,2,Feb,516,5.9,4.1,1.8,1.44,East,E Stroudsburg,Cooperative or other,13.1,-456,False
+Taos,2,Feb,565,11.8,21.9,-10.1,0.54,West,Red River Pass #2,SNOTEL,15.4,-198,False
+Breckenridge,12,Dec,620,13.5,14.9,-1.4,0.91,West,Breckenridge,Cooperative or other,0.7,-274,False
+Winter Park,3,Mar,620,28.8,33.5,-4.7,0.86,West,Winter Park,Cooperative or other,0.1,-219,False
+Mount Snow,3,Mar,514,13.3,17.0,-3.7,0.78,East,Peru,Cooperative or other,33.7,-282,False
+Sugarbush,11,Nov,552,1.6,0.9,0.7,1.78,East,S Lincoln,Cooperative or other,9.1,-491,False
+Keystone,4,Apr,600,33.7,1.0,32.6,33.7,West,Dillon 1 E,Cooperative or other,8.0,-232,False
+Snowshoe,2,Feb,547,6.3,6.2,0.1,1.02,East,Snowshoe,Cooperative or other,0.9,64,False
+Blue Mountain,11,Nov,436,0.2,0.0,0.1,,East,Beltzville Dam,Cooperative or other,12.3,-75,False
+Mammoth,3,Mar,617,50.1,4.1,46.0,12.22,West,Lee Vining,Cooperative or other,37.0,-828,True
+Snowbird,11,Nov,600,4.1,13.6,-9.4,0.3,West,Snowbird,SNOTEL,2.7,38,False
+Stratton,12,Dec,511,6.0,6.6,-0.6,0.91,East,Peru,Cooperative or other,16.6,-382,False
+Arapahoe Basin,1,Jan,587,20.5,38.9,-18.5,0.53,West,Grizzly Peak,SNOTEL,0.8,-117,False
+Breckenridge,1,Jan,620,21.6,23.9,-2.3,0.9,West,Breckenridge,Cooperative or other,0.7,-274,False
+Taos,12,Dec,575,5.3,10.3,-5.0,0.51,West,Red River Pass #2,SNOTEL,15.4,-198,False
+Taos,4,Apr,599,4.7,5.0,-0.2,0.94,West,Red River Pass #2,SNOTEL,15.4,-198,False
+Alta,2,Feb,549,39.7,82.8,-43.1,0.48,West,Alta,Cooperative or other,0.3,-245,False
+Sugarbush,4,Apr,518,4.9,0.6,4.3,8.17,East,S Lincoln,Cooperative or other,9.1,-491,False
+Sunday River,2,Feb,563,25.7,14.5,11.2,1.77,East,Berlin,Cooperative or other,26.2,-320,False
+Jackson Hole,3,Mar,620,50.5,73.9,-23.4,0.68,West,Phillips Bench,SNOTEL,10.0,-101,False
+Snowshoe,4,Apr,581,0.3,0.5,-0.1,0.6,East,Snowshoe,Cooperative or other,0.9,64,False
+Blue Mountain,12,Dec,415,1.1,0.5,0.6,2.2,East,Beltzville Dam,Cooperative or other,12.3,-75,False
+Blue Mountain,3,Mar,460,1.7,0.9,0.8,1.89,East,Beltzville Dam,Cooperative or other,12.3,-75,False
+Blue Mountain,1,Jan,439,1.7,1.2,0.5,1.42,East,Beltzville Dam,Cooperative or other,12.3,-75,False
+Palisades Tahoe,11,Nov,600,3.9,9.0,-5.2,0.43,West,Squaw Valley G.C.,SNOTEL,2.2,147,False
+Mammoth,11,Nov,566,3.6,0.6,3.1,6.0,West,Lee Vining,Cooperative or other,37.0,-828,True
+Seven Springs,2,Feb,520,5.9,2.7,3.2,2.19,East,Donegal 2 Nw,Cooperative or other,14.9,-301,False
+Killington,1,Jan,619,10.6,3.9,6.7,2.72,East,Rutland,Cooperative or other,12.9,-811,True
+Breckenridge,11,Nov,594,6.2,5.2,1.0,1.19,West,Breckenridge,Cooperative or other,0.7,-274,False
+Copper Mountain,1,Jan,618,25.5,32.6,-7.0,0.78,West,Copper Mountain,SNOTEL,2.2,16,False
+Steamboat,2,Feb,561,38.2,56.9,-18.7,0.67,West,Dry Lake,SNOTEL,8.4,-240,False
+Steamboat,4,Apr,597,33.9,42.0,-8.1,0.81,West,Dry Lake,SNOTEL,8.4,-240,False
+Steamboat,11,Nov,598,6.2,10.1,-4.0,0.61,West,Dry Lake,SNOTEL,8.4,-240,False
+Steamboat,12,Dec,607,18.6,28.0,-9.4,0.66,West,Dry Lake,SNOTEL,8.4,-240,False
+Heavenly,4,Apr,600,29.3,45.7,-16.3,0.64,West,Heavenly Valley,SNOTEL,2.4,16,False
+Winter Park,12,Dec,620,12.3,17.1,-4.8,0.72,West,Winter Park,Cooperative or other,0.1,-219,False

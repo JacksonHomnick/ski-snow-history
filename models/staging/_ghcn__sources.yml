@@ -1,0 +1,43 @@
+version: 2
+
+sources:
+  - name: ghcn
+    description: >
+      NOAA Global Historical Climatology Network Daily (GHCN Daily), pulled by
+      extract/ghcn.py into data/raw/ghcn/. Measured at weather stations,
+      including the NRCS SNOTEL mountain network (station IDs starting USS).
+      Each resort's station is listed in the resort_stations seed.
+      Every column arrives as text; staging casts it.
+    meta:
+      external_location: "read_csv('data/raw/ghcn/{name}.csv', header = true, all_varchar = true)"
+    tables:
+      - name: daily_snow
+        description: One row per station per day, Nov to Apr only.
+        columns:
+          - name: station_id
+            description: GHCN station ID, such as USS0011J42S.
+          - name: date
+            description: Observation date, YYYY-MM-DD.
+          - name: snowfall
+            description: New snow that day, in inches. Most SNOTEL stations leave it blank.
+          - name: snow_depth
+            description: Snow on the ground, in inches.
+
+  - name: noaa
+    description: >
+      NOAA Climate Prediction Center Oceanic Nino Index, pulled by
+      extract/oni.py into data/raw/noaa/. Every column arrives as text.
+    meta:
+      external_location: "read_csv('data/raw/noaa/{name}.csv', header = true, all_varchar = true)"
+    tables:
+      - name: oni
+        description: One row per overlapping 3 month window since 1950.
+        columns:
+          - name: season_code
+            description: The 3 month window as month initials, such as DJF for Dec, Jan, Feb.
+          - name: year
+            description: Year of the window's middle month.
+          - name: total_c
+            description: Average sea surface temperature in the Nino 3.4 region, in degrees Celsius.
+          - name: anomaly_c
+            description: Departure from normal, in degrees Celsius. +0.5 or more is El Nino; -0.5 or less is La Nina.

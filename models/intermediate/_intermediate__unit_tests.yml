@@ -1,0 +1,40 @@
+unit_tests:
+  - name: test_enso_phase_uses_dec_jan_feb_and_noaa_thresholds
+    description: >
+      A season takes its phase from the DJF window labeled with the next year:
+      DJF 2016 belongs to the 2015 to 16 season. Other windows are ignored,
+      and the 0.5 °C thresholds are inclusive.
+    model: int_enso_by_season
+    given:
+      - input: ref('stg_noaa__oni')
+        rows:
+          - {season_code: DJF, center_year: 2016, center_month: 1, oni_anomaly_c: 2.6}
+          - {season_code: NDJ, center_year: 2015, center_month: 12, oni_anomaly_c: 2.6}
+          - {season_code: DJF, center_year: 2022, center_month: 1, oni_anomaly_c: -0.5}
+          - {season_code: DJF, center_year: 2024, center_month: 1, oni_anomaly_c: 0.4}
+    expect:
+      rows:
+        - {season_start_year: 2015, oni_anomaly_c: 2.6, enso_phase: El Nino, enso_strength: Very strong}
+        - {season_start_year: 2021, oni_anomaly_c: -0.5, enso_phase: La Nina, enso_strength: Weak}
+        - {season_start_year: 2023, oni_anomaly_c: 0.4, enso_phase: Neutral, enso_strength: None}
+
+  - name: test_modeled_days_get_their_season
+    description: >
+      Jan to Apr days belong to the season that started the November before;
+      Nov and Dec days start their own season; May to Oct days are dropped.
+    model: int_resort_daily_modeled
+    given:
+      - input: ref('stg_openmeteo__daily_weather')
+        rows:
+          - {resort_name: Alta, weather_date: 2025-11-01, snowfall_in: 1.0}
+          - {resort_name: Alta, weather_date: 2026-01-05, snowfall_in: 2.0}
+          - {resort_name: Alta, weather_date: 2026-04-30, snowfall_in: 3.0}
+          - {resort_name: Alta, weather_date: 2026-05-01, snowfall_in: 4.0}
+      - input: ref('int_openmeteo__daily_snow_depth')
+        rows:
+          - {resort_name: Alta, weather_date: 2026-01-05, snow_depth_in: 40.0}
+    expect:
+      rows:
+        - {resort_name: Alta, weather_date: 2025-11-01, season_start_year: 2025, snowfall_in: 1.0, snow_depth_in: null}
+        - {resort_name: Alta, weather_date: 2026-01-05, season_start_year: 2025, snowfall_in: 2.0, snow_depth_in: 40.0}
+        - {resort_name: Alta, weather_date: 2026-04-30, season_start_year: 2025, snowfall_in: 3.0, snow_depth_in: null}

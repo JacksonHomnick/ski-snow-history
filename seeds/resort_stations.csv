@@ -1,0 +1,32 @@
+resort_name,station_id,station_name,station_network,distance_km,elevation_gap_m,snow_depth_coverage_pct
+Snowshoe,USC00468308,Snowshoe,Cooperative or other,0.9,64,97
+Blue Mountain,USC00360560,Beltzville Dam,Cooperative or other,12.3,-75,71
+Camelback,USC00368596,E Stroudsburg,Cooperative or other,13.1,-456,93
+Stratton,USC00436335,Peru,Cooperative or other,16.6,-382,78
+Killington,USC00436995,Rutland,Cooperative or other,12.9,-811,98
+Sugarbush,USC00437612,S Lincoln,Cooperative or other,9.1,-491,90
+Sunday River,USC00270690,Berlin,Cooperative or other,26.2,-320,100
+Arapahoe Basin,USS0005K09S,Grizzly Peak,SNOTEL,0.8,-117,95
+Copper Mountain,USS0006K24S,Copper Mountain,SNOTEL,2.2,16,99
+Winter Park,USC00059175,Winter Park,Cooperative or other,0.1,-219,100
+Steamboat,USS0006J01S,Dry Lake,SNOTEL,8.4,-240,99
+Alta,USC00420072,Alta,Cooperative or other,0.3,-245,94
+Snowbird,USS0011J42S,Snowbird,SNOTEL,2.7,38,100
+Brighton,USC00427846,Silver Lake Brighton,Cooperative or other,0.3,-136,93
+Jackson Hole,USS0010F23S,Phillips Bench,SNOTEL,10.0,-101,100
+Big Sky,USS0011D19S,Lone Mountain,SNOTEL,2.9,107,100
+Taos,USS0005N11S,Red River Pass #2,SNOTEL,15.4,-198,98
+Palisades Tahoe,USS0020K30S,Squaw Valley G.C.,SNOTEL,2.2,147,100
+Mammoth,USC00044881,Lee Vining,Cooperative or other,37.0,-828,98
+Whitetail,USC00181790,Hagerstown 1E,Cooperative or other,23.0,-238,100
+Liberty,USC00182906,Emmitsburg 2 Se,Cooperative or other,12.4,-177,87
+Roundtop,USW00014711,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,100
+Seven Springs,USC00362183,Donegal 2 Nw,Cooperative or other,14.9,-301,90
+Mount Snow,USC00436335,Peru,Cooperative or other,33.7,-282,78
+Okemo,USC00436335,Peru,Cooperative or other,21.7,-282,78
+Stowe,USC00435416,Mt Mansfield,Cooperative or other,2.8,304,94
+Keystone,USC00052281,Dillon 1 E,Cooperative or other,8.0,-232,100
+Breckenridge,USC00050909,Breckenridge,Cooperative or other,0.7,-274,100
+Vail,USS0006K39S,Vail Mountain,SNOTEL,2.6,39,100
+Park City,USS0011J56S,Thaynes Canyon,SNOTEL,4.0,313,100
+Heavenly,USS0019L24S,Heavenly Valley,SNOTEL,2.4,16,100

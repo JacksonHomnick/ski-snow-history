@@ -1,0 +1,33 @@
+resort_name,state,region,pass,latitude,longitude,elevation_m,station_id,station_name,station_network,station_distance_km,station_elevation_gap_m,station_coverage_pct
+Snowshoe,WV,East,Ikon,38.4089,-79.9934,1400,USC00468308,Snowshoe,Cooperative or other,0.9,64,97
+Blue Mountain,PA,East,Ikon,40.8106,-75.5136,300,USC00360560,Beltzville Dam,Cooperative or other,12.3,-75,71
+Camelback,PA,East,Ikon,41.0517,-75.3553,600,USC00368596,E Stroudsburg,Cooperative or other,13.1,-456,93
+Stratton,VT,East,Ikon,43.1134,-72.9081,900,USC00436335,Peru,Cooperative or other,16.6,-382,78
+Killington,VT,East,Ikon,43.6045,-72.8201,1000,USC00436995,Rutland,Cooperative or other,12.9,-811,98
+Sugarbush,VT,East,Ikon,44.1359,-72.9013,900,USC00437612,S Lincoln,Cooperative or other,9.1,-491,90
+Sunday River,ME,East,Ikon,44.4734,-70.8566,600,USC00270690,Berlin,Cooperative or other,26.2,-320,100
+Arapahoe Basin,CO,West,Ikon,39.6425,-105.8719,3500,USS0005K09S,Grizzly Peak,SNOTEL,0.8,-117,95
+Copper Mountain,CO,West,Ikon,39.5022,-106.1497,3200,USS0006K24S,Copper Mountain,SNOTEL,2.2,16,99
+Winter Park,CO,West,Ikon,39.8868,-105.7625,3000,USC00059175,Winter Park,Cooperative or other,0.1,-219,100
+Steamboat,CO,West,Ikon,40.4572,-106.8045,2800,USS0006J01S,Dry Lake,SNOTEL,8.4,-240,99
+Alta,UT,West,Ikon,40.5884,-111.6386,2900,USC00420072,Alta,Cooperative or other,0.3,-245,94
+Snowbird,UT,West,Ikon,40.583,-111.6508,2900,USS0011J42S,Snowbird,SNOTEL,2.7,38,100
+Brighton,UT,West,Ikon,40.598,-111.5832,2800,USC00427846,Silver Lake Brighton,Cooperative or other,0.3,-136,93
+Jackson Hole,WY,West,Ikon,43.5875,-110.8279,2600,USS0010F23S,Phillips Bench,SNOTEL,10.0,-101,100
+Big Sky,MT,West,Ikon,45.2857,-111.4012,2600,USS0011D19S,Lone Mountain,SNOTEL,2.9,107,100
+Taos,NM,West,Ikon,36.596,-105.4545,3200,USS0005N11S,Red River Pass #2,SNOTEL,15.4,-198,98
+Palisades Tahoe,CA,West,Ikon,39.197,-120.2357,2300,USS0020K30S,Squaw Valley G.C.,SNOTEL,2.2,147,100
+Mammoth,CA,West,Ikon,37.6308,-119.0326,2900,USC00044881,Lee Vining,Cooperative or other,37.0,-828,98
+Whitetail,PA,East,Epic,39.7406,-77.9333,400,USC00181790,Hagerstown 1E,Cooperative or other,23.0,-238,100
+Liberty,PA,East,Epic,39.763,-77.3753,300,USC00182906,Emmitsburg 2 Se,Cooperative or other,12.4,-177,87
+Roundtop,PA,East,Epic,40.1104,-76.9277,300,USW00014711,Middletown Harrisburg Intl Ap,Cooperative or other,16.3,-209,100
+Seven Springs,PA,East,Epic,40.023,-79.297,850,USC00362183,Donegal 2 Nw,Cooperative or other,14.9,-301,90
+Mount Snow,VT,East,Epic,42.9602,-72.9204,800,USC00436335,Peru,Cooperative or other,33.7,-282,78
+Okemo,VT,East,Epic,43.4016,-72.717,800,USC00436335,Peru,Cooperative or other,21.7,-282,78
+Stowe,VT,East,Epic,44.5303,-72.7814,900,USC00435416,Mt Mansfield,Cooperative or other,2.8,304,94
+Keystone,CO,West,Epic,39.6045,-105.944,3000,USC00052281,Dillon 1 E,Cooperative or other,8.0,-232,100
+Breckenridge,CO,West,Epic,39.4817,-106.0384,3200,USC00050909,Breckenridge,Cooperative or other,0.7,-274,100
+Vail,CO,West,Epic,39.6061,-106.355,3100,USS0006K39S,Vail Mountain,SNOTEL,2.6,39,100
+Park City,UT,West,Epic,40.6514,-111.508,2500,USS0011J56S,Thaynes Canyon,SNOTEL,4.0,313,100
+Heavenly,CA,West,Epic,38.9353,-119.94,2600,USS0019L24S,Heavenly Valley,SNOTEL,2.4,16,100
+Tremblant,QC,East,Ikon,46.2097,-74.5858,600,,,,,,
