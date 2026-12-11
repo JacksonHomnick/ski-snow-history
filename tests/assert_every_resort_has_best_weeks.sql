@@ -1,9 +1,12 @@
--- Every resort with weather history gets 3 best weeks.
+-- Every resort with modeled weather history gets 3 best weeks.
 -- A resort missing here was silently dropped by a filter.
+-- Station data alone also creates week history rows, so count only
+-- resorts with modeled snowfall (seasons > 0).
 with resorts_with_history as (
 
     select distinct resort_name
     from {{ ref('fct_resort_week_history') }}
+    where seasons > 0
 
 )
 
