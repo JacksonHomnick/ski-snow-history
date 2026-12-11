@@ -38,6 +38,15 @@ with st.sidebar:
     shown = picked or names
 
 
+# 32 lines on one chart is unreadable, so the rain chart starts with a few well known
+# resorts until you pick your own in the sidebar.
+RAIN_DEFAULTS = {
+    "All": ["Snowshoe", "Killington", "Stowe", "Alta", "Vail", "Palisades Tahoe"],
+    "East": ["Snowshoe", "Seven Springs", "Killington", "Stowe", "Sunday River", "Tremblant"],
+    "West": ["Alta", "Vail", "Jackson Hole", "Big Sky", "Palisades Tahoe", "Mammoth"],
+}
+
+
 def week_order(frame):
     return frame.sort_values("week_of_season")["week_starts"].drop_duplicates().tolist()
 
@@ -75,7 +84,11 @@ with best_tab:
 with rain_tab:
     st.subheader("How often does a trip get rained on?")
     st.write("Share of seasons with a quarter inch or more of rain that week.")
-    rain = weeks[weeks["resort_name"].isin(shown)]
+    rain_resorts = picked or RAIN_DEFAULTS[region]
+    if not picked:
+        st.caption(f"Showing {len(rain_resorts)} resorts: {', '.join(rain_resorts)}. "
+                   "Pick resorts in the sidebar to compare others.")
+    rain = weeks[weeks["resort_name"].isin(rain_resorts)]
     st.altair_chart(
         alt.Chart(rain).mark_line(point=True).encode(
             x=alt.X("week_starts:N", sort=week_order(rain), title="Week starting"),
